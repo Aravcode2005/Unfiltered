@@ -23,3 +23,15 @@ html,body{overflow-x:clip}
 
 /* Field notes: evidence beats labels */
 .evidence-section{background:#f5f7fb}.evidence-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.evidence-card{background:white;border:2px solid #202124;border-radius:21px;padding:23px 19px;box-shadow:5px 5px 0 #202124}.evidence-card:nth-child(1){border-top:9px solid #4285F4}.evidence-card:nth-child(2){border-top:9px solid #EA4335}.evidence-card:nth-child(3){border-top:9px solid #FBBC05}.evidence-card:nth-child(4){border-top:9px solid #34A853}.evidence-card h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(21px,2vw,28px);line-height:1.15;margin:15px 0}.evidence-card p{line-height:1.7;color:#43474e}.evidence-glyph{font-size:12px;font-weight:800;letter-spacing:.08em}.evidence-footnote{margin-top:32px;border-left:6px solid #4285F4;padding:16px 20px;background:white;border-radius:8px;line-height:1.6}.evidence-footnote a{font-weight:800;color:#1a73e8}@media(max-width:1050px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.evidence-grid{grid-template-columns:1fr}.hero-actions{flex-wrap:wrap}.hero-actions .btn{max-width:100%}}
+
+/* Gym photo journal */
+.gym-section{background:#f1f7ed;border-block:1px solid #dcebd9}
+.gym-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gym-gallery .gym-tile{position:relative;display:block;width:100%;height:auto;min-height:0;aspect-ratio:3/4;overflow:hidden;border:1px solid #d6e4d2;border-radius:18px;background:#202124;padding:0;box-shadow:var(--shadow);text-align:left}
+.gym-gallery .gym-tile img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.gym-gallery .gym-tile span{position:absolute;bottom:0;left:0;right:0;padding:28px 16px 14px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:11px;font-weight:800;letter-spacing:.1em}
+.gym-gallery .gym-tile:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.gym-footnote{margin:23px 0 0;font-size:11px;font-weight:800;letter-spacing:.11em;color:#53705a}.gym-footnote span{color:var(--green);font-size:18px;margin-left:8px}
+@media(min-width:981px){.site-menu{gap:clamp(13px,1.75vw,27px)}}
+@media(max-width:720px){.gym-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gym-gallery .gym-tile:first-child{grid-column:1/-1;aspect-ratio:4/3}}
+@media(max-width:420px){.gym-gallery{grid-template-columns:1fr}.gym-gallery .gym-tile:first-child{grid-column:auto;aspect-ratio:3/4}.gym-gallery .gym-tile{aspect-ratio:4/3}}
