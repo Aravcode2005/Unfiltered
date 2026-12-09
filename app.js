@@ -19,6 +19,25 @@
     filters.forEach(b => {b.classList.toggle('active', b === button); b.setAttribute('aria-pressed', String(b === button));});
     projects.forEach(card => {card.hidden = category !== 'all' && !(card.dataset.category||'').split(' ').includes(category);});
   }));
+  const count = document.querySelector('.filter .count');
+  if (count) count.textContent = projects.filter(card => !card.classList.contains('placeholder')).length;
+
+  // Sakura petals: a few at a time, none when the visitor prefers less motion.
+  const petals = document.querySelector('.petals');
+  if (petals && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const drop = () => {
+      if (document.hidden || petals.childElementCount > 14) return;
+      const p = document.createElement('i');
+      p.className = 'petal';
+      const size = 9 + Math.random() * 9;
+      p.style.cssText = `left:${Math.random() * 100}vw;width:${size}px;height:${size * .8}px;` +
+        `animation-duration:${9 + Math.random() * 8}s;--drift:${(Math.random() - .3) * 260}px;--spin:${360 + Math.random() * 540}deg`;
+      p.addEventListener('animationend', () => p.remove());
+      petals.appendChild(p);
+    };
+    setInterval(drop, 900);
+  }
+
   const progress = document.querySelector('.scroll-progress');
   let pending = false;
   function updateProgress() {

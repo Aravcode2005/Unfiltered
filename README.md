@@ -1,29 +1,30 @@
-# Arav Gupta — A Little Bit of Everything (Story Edition)
+# Arav Gupta — A Little Bit of Everything (Anime Edition)
 
 A colorful, storytelling-first portfolio refresh based on the existing public site, personal project notes, and the November 2026 engineering archive. Designed to feel like a creative person's home on the internet, not an engineer's dashboard.
 
-## What this version adds
+## What this version adds (anime edition, December 2026)
 
-- A four-chapter engineering narrative from PixelMania and HireFlow to cloud work, Dishari, Wayne Citadel, and TenseBots.
-- Thirteen project/creative cards with working **All / Engineering / AI + Research / Creative + Life** filters.
-- A candid Dishari reflection: the team shipped a demo but did not reach the next round.
-- Interactive, expandable incident notes (npm install, Docker Buildx, Nginx, LUKS).
-- An honest explanation of TenseBots as an early research prototype, not a finished self-learning AI workforce.
-- Four original photographs from the existing portfolio, plus creative life, video editing, martial arts and exploring.
-- Responsive mobile navigation, accessible photo lightbox, reduced-motion support, and no framework required to publish.
+- An original anime / manga look: thick ink outlines, pop shadows, halftone dots, speed lines, speech bubbles, katakana and kanji accents, and falling sakura petals (turned off for visitors who prefer reduced motion).
+- **Bit**, an original star-spirit mascot drawn as inline SVG (also the favicon). No characters or art from existing anime are used.
+- Every chapter is an "episode": the five-part journey now includes IF/GO (SEED Hackathon 2026) and Origin.
+- 16 project cards with working filters, including IF/GO, Origin and the AI code review benchmark, plus a "next episode loading" card.
+- A special IF/GO section and a new battle-scar note on agent safety.
+- The résumé is `assets/Arav_Gupta_Resume.pdf` (December 2026).
 
 ## Colors
 
-The palette uses familiar Google colors as inspiration, not official Google branding:
-
 | Name | Hex |
 |---|---|
-| Blue | `#4285F4` |
-| Red | `#EA4335` |
-| Yellow | `#FBBC05` |
-| Green | `#34A853` |
-| Cream page | `#FAFAF7` |
-| Charcoal | `#202124` |
+| Sakura pink | `#FF6FB5` |
+| Sky | `#38BDF8` |
+| Lemon | `#FFD93D` |
+| Lavender | `#A78BFA` |
+| Mint | `#34D399` |
+| Coral | `#FF8A5B` |
+| Ink | `#1E1A3A` |
+| Paper | `#FFF8FC` |
+
+Fonts: Mochiy Pop One (headings) and M PLUS Rounded 1c (body), from Google Fonts.
 
 ## Run it
 
