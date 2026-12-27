@@ -17,7 +17,8 @@ Some things shipped. Some broke spectacularly. Some are still sketches and exper
 1. **The spark:** PixelMania and HireFlow, where building features turned into understanding shared state, workflow, identity and automation.
 2. **The real world:** MoodBuds, Awaaz, Automex and a Linux recovery taught infrastructure, network boundaries, delivery, logs and incident response.
 3. **The all-nighter:** Dishari was a multilingual document-assistance demo built under hackathon pressure. It did not advance to the next round. It still shipped, and became a source of technical and human lessons.
-4. **What's next:** Wayne Citadel security reasoning and TenseBots autonomous DevSecOps agents. A working local prototype is not the same as proven self-improving model weights.
+4. **The comeback:** Dishari returned in December 2026 as a tool that checks a bank's loans against RBI circulars, and finished in the Top 12 at GIFT 2026 with team ANTRION.
+5. **What's next:** Wayne Citadel security reasoning and TenseBots autonomous DevSecOps agents. A working local prototype is not the same as proven self-improving model weights.
 
 ## What the failures taught
 

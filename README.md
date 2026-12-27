@@ -6,7 +6,7 @@ A colorful, storytelling-first portfolio refresh based on the existing public si
 
 - An original anime / manga look: thick ink outlines, pop shadows, halftone dots, speed lines, speech bubbles, katakana and kanji accents, and falling sakura petals (turned off for visitors who prefer reduced motion).
 - **Bit**, an original star-spirit mascot drawn as inline SVG (also the favicon). No characters or art from existing anime are used.
-- Every chapter is an "episode": the five-part journey now includes IF/GO (SEED Hackathon 2026) and Origin.
+- Every chapter is an "episode": the seven-part journey now includes IF/GO (SEED Hackathon 2026), the Dishari comeback (GIFT 2026 Top 12) and Origin.
 - 16 project cards with working filters, including IF/GO, Origin and the AI code review benchmark, plus a "next episode loading" card.
 - A special IF/GO section and a new battle-scar note on agent safety.
 - The résumé is `assets/Arav_Gupta_Resume.pdf` (December 2026).
